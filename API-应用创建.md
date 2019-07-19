@@ -1,5 +1,6 @@
 **请求：**
-- `POST /apps`
+- POST /apps
+- application/x-www-form-urlencode
 
 **参数：**
 
