@@ -1,3 +1,3 @@
-# 领取任务
+# 任务领取
 
 POST /tasks/workers
