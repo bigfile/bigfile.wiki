@@ -1,5 +1,9 @@
 Welcome to the bigfile wiki!
 
+# Read First
+* [签名计算规则](/bigfile/bigfile/wiki/签名计算规则)
+* [文件名规范](/bigfile/bigfile/wiki/文件名规范)
+
 # API
 
 * [应用创建](/bigfile/bigfile/wiki/API-应用创建)
