@@ -11,7 +11,7 @@
 |name|string|是|是|应用名称。2-100字符|
 |note|string|否|否|备注信息。0-1000字符|
 
-**返回：**
+**成功返回：**
 ```
 {
     "request_id": 1000000,
@@ -26,6 +26,15 @@
 }
 ```
 
+**错误返回：**
+```
+{
+    "request_id": 1000000,
+    "success": false,
+    "errors": []
+}
+```
+
 **返回参数：**
 
 |字段|类型|说明|
@@ -37,4 +46,6 @@
 |appName|string|App Name|
 |appNote|string|App Note|
 |createdAt|timestamp|创建时间戳,单位：秒|
+|errors|String Array|错误信息|
+
 
