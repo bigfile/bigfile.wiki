@@ -36,5 +36,5 @@
 |appSecret|string|App Secret|
 |appName|string|App Name|
 |appNote|string|App Note|
-|createdAt|timestamp|创建时间戳|
+|createdAt|timestamp|创建时间戳,单位：秒|
 
