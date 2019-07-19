@@ -4,7 +4,7 @@
 - `/apps`
 - `POST`
 
-**参数：**
+**请求参数：**
 
 |字段|类型|必填|唯一|注释|
 |:---|:---|:---|:---|---|
@@ -17,11 +17,24 @@
     "request_id": 1000000,
     "success": true,
     "result": {
-        "appId": "5d09c87be6bb1485162089t1zf",
-        "secret": "5d09c87be6bb1485162089t1zf",
+        "appId": "10000",
+        "appSecret": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
         "appName": "app-name,
         "appNote": "app-note",
         "createdAt": 1234567890  
     }
 }
 ```
+
+**返回参数：**
+
+|字段|类型|说明|
+|:---|:---|---|
+|request_id|string|请求id|
+|success|boolean|运行是否成功|
+|appId|string|App ID|
+|appSecret|string|App Secret|
+|appName|string|App Name|
+|appNote|string|App Note|
+|createdAt|timestamp|创建时间戳|
+
