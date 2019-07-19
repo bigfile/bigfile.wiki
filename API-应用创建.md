@@ -1,6 +1,5 @@
 **请求：**
 - `POST /apps`
-- `Content-Type: multipart/form-data`
 
 **参数：**
 
