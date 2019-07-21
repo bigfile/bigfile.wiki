@@ -29,7 +29,8 @@
 {
     "request_id": 1000000,
     "success": false,
-    "error": ""
+    "errorCode": ""
+    "errorMsg": ""
 }
 ```
 
@@ -44,6 +45,7 @@
 |appName|string|App Name|
 |appNote|string|App Note|
 |createdAt|timestamp|创建时间戳，单位：秒|
-|error|string|错误信息|
+|errorCode|int|错误编码|
+|errorMsg|string|错误信息|
 
 
