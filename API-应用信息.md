@@ -14,7 +14,7 @@
     "request_id": 1000000,
     "success": true,
     "result": {
-        "appId": "10000",
+        "appId": "xxxxxxxxxxxxxxxx",
         "appSecret": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
         "appName": "app-name,
         "appNote": "app-note",
