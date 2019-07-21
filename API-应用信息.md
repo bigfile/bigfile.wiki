@@ -1,6 +1,5 @@
 **请求：**
 - GET /apps/{id}
-- application/x-www-form-urlencode
 
 **参数：**
 
