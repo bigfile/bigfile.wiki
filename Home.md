@@ -10,6 +10,7 @@ Welcome to the bigfile wiki!
 * [应用创建](/bigfile/bigfile/wiki/API-应用创建)
 * [应用修改](/bigfile/bigfile/wiki/API-应用修改)
 * [应用搜索](/bigfile/bigfile/wiki/API-应用搜索)
+* [应用信息](/bigfile/bigfile/wiki/API-应用信息)
 
 ***
 
