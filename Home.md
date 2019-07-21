@@ -1,6 +1,6 @@
 Welcome to the bigfile wiki!
 
-# Read First
+# Common
 * [签名计算规则](/bigfile/bigfile/wiki/签名计算规则)
 * [文件名规范](/bigfile/bigfile/wiki/文件名规范)
 * [错误信息列表](/bigfile/bigfile/wiki/错误信息列表)
