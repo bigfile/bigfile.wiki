@@ -17,7 +17,7 @@ DELETE /files
 ``` 
   {
     "request_id": 1000000,
-	"success": true,
+    "success": true,
     "result": {
       "path": "/test/test.doc"
     }
