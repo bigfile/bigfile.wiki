@@ -6,7 +6,7 @@ PATCH /tokens
 |:---|:---|:---|---|
 |appId|string|是|应用ID|
 |request_time|timestamp|是|请求时间戳，精确到秒。五分钟内有效。|
-|sign|string||请求签名|	
+|sign|string|是|请求签名|	
 |token|string|是|Access Token|
 |expired_at|timestamp|否|指定过期时间戳，默认5分钟有效期， -1 表示永久有效|
 |remaining_times|integer|否|为token设置有效次数 默认为-1，-1表示永久有效|
