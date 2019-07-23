@@ -2,6 +2,7 @@
 
 POST /tokens
 **参数：**
+
 |字段|类型|必填|注释|
 |:---|:---|:---|---|
 |appId|string|是|应用ID|
@@ -16,11 +17,15 @@ POST /tokens
 |extra|json|否|json 字符串，用于存储额外的信息，例如：{"watermark":{"text":"qi.lin 林奇"}}|
 
 **extra参数说明**
-|extra.watermark.text|	string|	是|水印内容|
+
+|字段|类型|必填|注释|
+|:---|:---|:---|---|
+|extra.watermark.text|string|是|水印内容|
 |extra.watermark.density|integer|否|PDF打水印时，用于设置图片的像素密度，min: 100，max: 300，默认：200|
 |extra.watermark.fontSize|integer|否|字体大小，默认：Math.floor(（density / 100）* 32)|
-|extra.watermark.rotate|integer|	否|	默认：-45，水印倾斜°。|
-|extra.watermark.fontColor|string|	否|	默认：#ececec，字体颜色。|
+|extra.watermark.rotate|integer|否|默认：-45，水印倾斜°。|
+|extra.watermark.fontColor|string|否|默认：#ececec，字体颜色。|
+
 **成功：**
 ```
  {
