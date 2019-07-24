@@ -29,19 +29,3 @@ GET /download
 
 **带密钥 token 签名示例**
 
-```php
-<?php
-
-$token = '98c6c14acce440c6ab3058d2970d5a0f';
-$tokenSecret = '9621e34c0d16b218fa5314663b2e88de';
-$requestTime = 1552886452;
-$slug = 'NzAxMTIyMzMzNA==';
-
-$waitSignStr = 'request_time=1552886452&slug=NzAxMTIyMzMzNA==&token=98c6c14acce440c6ab3058d2970d5a0f9621e34c0d16b218fa5314663b2e88de';
-$sign = md5($waitSignStr);  // 227231b1d61507f9df2507f12a2a1166
-
-$url = 'https://box-filestorage-uat.niohome.com/api/objects/download?request_time=1552886452&slug=NzAxMTIyMzMzNA==&token=98c6c14acce440c6ab3058d2970d5a0f&sign=227231b1d61507f9df2507f12a2a1166';
-
-
-http_get($url);
-```
