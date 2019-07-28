@@ -45,5 +45,5 @@ PATCH /files
 |md5 |string   |上传文件的md5|
 |sha1 |string   |上传文件的sha1  |
 |types |string-array   |对象类型数组 |
-|download_link |url   |下载链接，当上传了文件的时候有效 |
+|downloadLink |url   |下载链接，当上传了文件的时候有效 |
 |slug |string   |文件标识 |
