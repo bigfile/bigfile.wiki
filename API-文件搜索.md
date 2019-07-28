@@ -55,19 +55,19 @@ GET /files
 
 |参数名|类型|说明|
 |:-----  |:-----|-----|
-|request_id |string   |请求id  |
+|requestId |string   |请求id  |
 |total |int   |搜索结果总数  |
 |page |int   |搜索结果第几页 |
 |size |int   |搜索结果每页数量 |
 |data.path |string   |上传路径  |
 |data.size |int   |文件或目录占用大小  |
-|data.dir_count |int   |子目录数量  |
-|data.file_count |int   |子文件数量  |
+|data.dirCount |int   |子目录数量  |
+|data.fileCount |int   |子文件数量  |
 |data.crc32 |string   |上传文件的crc32  |
 |data.md5 |string   |上传文件的md5|
 |data.sha1 |string   |上传文件的sha1  |
 |data.types |string-array   |对象类型数组 |
 |data.slug |string   |文件标识 |
-|data.created_at |timestamp  |创建时间 |
-|data.updated_at |timestamp   |修改时间|
+|data.createdAt |timestamp  |创建时间 |
+|data.updatedAt |timestamp   |修改时间|
 
