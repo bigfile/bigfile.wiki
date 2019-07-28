@@ -27,7 +27,7 @@ PATCH /files
       "md5": "b36e0beb90db682003c5c41456daa0a5" ,
       "sha1": "ff4d91031eccb22d3b04d9e90a124d790abe198a",
 	  "types": ["file", "office", "doc", ... ],
-	  "download_link": "http://www.xxx.com/api/download/xxxxx",
+	  "downloadLink": "http://www.xxx.com/api/download/xxxxx",
 	  "slug" : "M39TU0Mg=="
     }
   }
