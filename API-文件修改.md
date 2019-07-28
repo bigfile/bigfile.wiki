@@ -9,8 +9,8 @@ PATCH /files
 |:----|:---|:-----|-----|
 |token |是  |string | Access Token    |
 |path |是  |string | 要修改的对象路径，最大1000字符|
-|new_path |否  |string | 新对象路径，最大1000字符|
-|request_time | 否 |int | 请求时间，当 secret创建时必选 |
+|newPath |否  |string | 新对象路径，最大1000字符|
+|requestTime | 否 |int | 请求时间，当 secret创建时必选 |
 |sign | 否 |string | 签名，当 secret 创建时必选 |
 
 
@@ -18,7 +18,7 @@ PATCH /files
 
 ``` 
   {
-    "request_id": 1000000,
+    "requestId": 1000000,
     "success": true,
     "result": {
       "path": "/test/test.doc",
@@ -38,7 +38,7 @@ PATCH /files
 
 |参数名|类型|说明|
 |:-----  |:-----|-----|
-|request_id |string   |请求id  |
+|requestId |string   |请求id  |
 |path |string   |上传路径  |
 |size |int   |上传文件大小  |
 |crc32 |string   |上传文件的crc32  |
