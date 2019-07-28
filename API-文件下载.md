@@ -27,5 +27,4 @@ GET /download
 - request_time 在 header 传入的时候参数名为 request-time
 - sign 参与计算是： (request_time ,token ,  get param / post param)
 
-**带密钥 token 签名示例**
 
