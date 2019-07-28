@@ -15,7 +15,6 @@ GET /files
 | request_time | 否 |int | 请求时间，当 secret创建时必选 |
 | sign | 否 |string | 签名，当 secret 创建时必选 |
 | is_complete | 否 |int | 是否已全部上传（ 0 表示未上传完，1表示上传完成） 默认为 1 |
-|tags|否|string|文件属性|
 
 **返回示例**
 
