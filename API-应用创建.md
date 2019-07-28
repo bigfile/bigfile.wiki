@@ -12,7 +12,7 @@
 **成功：**
 ```
 {
-    "requestId": 1000000,
+    "requestId": "xxxxxxxxx",
     "success": true,
     "result": {
         "appId": "xxxxxxxxxxxxxxxx",
@@ -27,7 +27,7 @@
 **错误：**
 ```
 {
-    "requestId": 1000000,
+    "requestId": "xxxxxxxxx",
     "success": false,
     "errorCode": ""
     "errorMsg": ""
