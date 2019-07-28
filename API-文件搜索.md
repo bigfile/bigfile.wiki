@@ -12,15 +12,15 @@ GET /files
 |page |否 |int   |第几页。默认1 |
 |size |否 |int   |每页获取数量，默认20，最大100|
 |sort |否 |string-list   |排序方式。size 按大小顺序；-size 按大小倒叙；ctime  创建时间顺序；-ctime 创建时间倒叙；utime 更新时间顺序；-utime 更新时间倒叙|
-| request_time | 否 |int | 请求时间，当 secret创建时必选 |
+| requestTime | 否 |int | 请求时间，当 secret创建时必选 |
 | sign | 否 |string | 签名，当 secret 创建时必选 |
-| is_complete | 否 |int | 是否已全部上传（ 0 表示未上传完，1表示上传完成） 默认为 1 |
+| isComplete | 否 |int | 是否已全部上传（ 0 表示未上传完，1表示上传完成） 默认为 1 |
 
 **返回示例**
 
 ``` 
   {
-    "request_id": 1000000,
+    "requestId": 1000000,
 	"success": true,
 	"result": {
 		"total": 999,
@@ -32,8 +32,8 @@ GET /files
 			  "size": 9999999,
 			  "count": 0,
 			  "types": ["directory"],
-			  "created_at": 1234567890,
-			  "updated_at": 1234567890		  
+			  "createdAt": 1234567890,
+			  "updatedAt": 1234567890		  
 			},
 			{
 			  "path": "/test/test.doc",
@@ -43,8 +43,8 @@ GET /files
 			  "sha1": "ff4d91031eccb22d3b04d9e90a124d790abe198a"
 			  "types": ["file", "office", "doc", ... ], 
 			   "slug" => "M39TU0Mg==",
-			  "created_at": 1234567890,
-			  "updated_at": 1234567890,
+			  "createdAt": 1234567890,
+			  "updatedAt": 1234567890,
 			},
 		]	
 	}
