@@ -12,13 +12,13 @@
 **成功：**
 ```
 {
-    "request_id": 1000000,
+    "requestId": "xxxxxxxxx",
     "success": true,
     "result": {
         "appId": "xxxxxxxxxxxxxxxx",
         "appSecret": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-        "appName": "app-name,
-        "appNote": "app-note",
+        "appName": "app name,
+        "appNote": "app note",
         "createdAt": 1234567890  
     }
 }
@@ -27,7 +27,7 @@
 **错误：**
 ```
 {
-    "request_id": 1000000,
+    "requestId": "xxxxxxxxx",
     "success": false,
     "errorCode": ""
     "errorMsg": ""
@@ -38,7 +38,7 @@
 
 |字段|类型|说明|
 |:---|:---|---|
-|request_id|string|请求id|
+|requestId|string|请求id|
 |success|boolean|运行是否成功|
 |appId|string|App ID|
 |appSecret|string|App Secret|
