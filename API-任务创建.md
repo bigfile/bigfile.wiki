@@ -2,13 +2,24 @@
 
 POST /tasks
 
+
+### 有些任务无法即时处理，所以 bigfile采取异步处理，回调通知的方案。客户系统创建任务之后，有相应的worker会拉取任务、执行，并把结果通过回调通知客户系统。目前支持以下几种任务：
+
+* 	index: 文档内容索引（pdf, txt, doc, docx, ppt, pptx, xls, xlsx, html），提取文档内的文字，在ES中建立索引，以通过关键词进行搜索
+* 	doc2img: 对象转图片（pdf, excel, word, ppt, html, htm），将对象转换成图片，保存在指定的路径下
+* 	doc2pdf: 对象转pdf（excel, word, ppt），将对象转换成图片，保存在指定的路径下
+
+**需要注意的是，异步任务有失败的可能性，请各个客户端做好容错处理！！**
+
+每个任务都有其需要的参数，但是也有一些参数用于是共同的，公共参数和特定类型参数都参与签名，如下：
+***
 **通用参数：** 
 
 |参数名|必选|类型|说明|
 |:----    |:---|:----- |-----   |
 | clientId |是  |string | 客户端id    |
 | callbackUrl |是  |string | 回调URL |
-| type | 否|string | 任务类型，可选：vin, index, doc2img, driver |
+| type | 否|string | 任务类型，可选： index, doc2img, doc2pdf |
 | sign |否  |string | 参数签名   |
 | requestTime | 否 |int | 请求时间，当 secret创建时必选 |
 | notice | 否 |string | 额外说明 |
