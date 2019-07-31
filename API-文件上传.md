@@ -19,7 +19,7 @@ POST /files
 |hidden |否  |boolean | 隐藏文件将不会被搜索到。当文件分片上传，未全部上传完成时，建议设置为隐藏状态。默认：否   |
 |tags|否|string|多个tag使用英文逗号分隔，总共最大1000字符|
 
-overwrite、rename、append 只能同时使用一个
+- overwrite、rename、append 只能同时使用一个
 
 **返回示例**
 
