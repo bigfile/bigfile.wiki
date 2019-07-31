@@ -10,7 +10,7 @@ POST /files
 |requestTime | 否 |int | 请求时间，当token设置了secret时为必填 |
 |sign | 否 |string | 签名，当token设置了secret时为必填 |
 |path |是  |string | 对象路径，最大1000字符|
-|file | 否|file | 上传文件，最大10MB。 |
+|file | 是|file | 上传文件，最大10MB。 |
 |operation |否  |int | 若路径文件已存在：0报错；1覆盖；2追加；3创建新名字。默认：0报错   |
 |hash | 否 |string | 文件的hash值，sha256算法，64个字符|
 |size | 否 |int | 文件的大小，最大10MB|
