@@ -16,7 +16,6 @@ POST /files
 |size | 否 |int | 文件的大小，最大10MB|
 |isComplete | 否 |int | 是否已全部上传（ 0 表示未上传完，1表示上传完成） 默认为 1 |
 |tags|否|string|多个tag使用英文逗号分隔，总共最大1000字符|
-|task|否|string|基于该文件，创建任务，json字符串，例如：`{"type": "index","action":"create","start_time":"2019-01-01", end_time:"2019-05-04"}`，必要参数：`type`, `callback_url`, 其他的遵循任务类型提交，详见创建任务|
  
 **返回示例**
 
