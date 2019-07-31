@@ -4,6 +4,7 @@ PATCH /tokens
 
 |字段|类型|必填|注释|
 |:---|:---|:---|---|
+|token|string|要修改的Token|
 |appId|string|是|应用ID|
 |requestTime|timestamp|是|请求时间戳，精确到秒。五分钟内有效。|
 |sign|string|是|请求签名|	
@@ -33,7 +34,7 @@ PATCH /tokens
 
 |字段|类型|说明|
 |:---|:---|---|
-|token|string|生成的Token值（十分钟内有效）|
+|token|string|修改的Token值|
 |path|string|该token的有效路径|
 |ip|string|该token IP白名单|
 |expiredAt|timestamp|该token过期时间|
