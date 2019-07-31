@@ -15,7 +15,7 @@ POST /files
 |hash | 否 |string | 文件的hash值，sha256算法，64个字符|
 |size | 否 |int | 文件的大小，最大10MB|
 |chunkIndex | 否 |int | 分片上传时，指定分片位置，从0开始|
-|isComplete | 否 |int | 是否已全部上传（ 0 表示未上传完，1表示上传完成） 默认为 1 |
+|chunkCount | 否 |int | 分片上传时，指定分片数量 |
 |tags|否|string|多个tag使用英文逗号分隔，总共最大1000字符|
  
 **返回示例**
