@@ -26,10 +26,10 @@ POST /files
   "requestId": xxxxxxxxx,
   "success": true,
   "result": {
+    "fileId" : "M39TU0Mg==",
     "path": "/test/test.doc",
     "size": 9999999,
     "hash": "xxxxxxxxx",
-    "slug" : "M39TU0Mg==",
     "tags": "tag1,tag2,tag3"
   }
 }
@@ -39,12 +39,9 @@ POST /files
 
 |参数名|类型|说明|
 |:-----  |:-----|-----|
-|request_id |string   |请求id  |
-|path |string   |上传路径  |
-|size |int   |上传文件大小  |
-|crc32 |string   |上传文件的crc32  |
-|md5 |string   |上传文件的md5|
-|sha1 |string   |上传文件的sha1  |
-|tags |string-array   |tag数组|
-|types |string-array   |对象类型数组 |
-|slug |string   |文件标识 |
+|requestId|string|请求id|
+|fileId |string   |文件id |
+|path |string   |文件路径  |
+|size |int   |上传内容大小  |
+|hash |sha512   |上传内容hash  |
+|tags |string   |文件Tags|
