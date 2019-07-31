@@ -11,7 +11,7 @@ GET /download
 |token |是  |string | 创建令牌生成的Token值    |
 |requestTime | 否 | timestamp | 请求时间，当token设置了secret时为必填 |
 |sign | 否 |string | 签名，当token设置了secret时为必填 |
-|attachment |否  |string |（不填默认在线打开）填了就是下载请求 header头增加 Content-Disposition=attachment  |
+|attachment |否  |string |（不填，浏览器默认会在线打开）填了就是下载请求 header头增加 Content-Disposition=attachment  |
 
 
  **返回示例**
