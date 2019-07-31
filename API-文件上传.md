@@ -22,20 +22,17 @@ POST /files
 **返回示例**
 
 ``` 
-  {
-    "request_id": 1000000,
-	"success": true,
-    "result": {
-      "path": "/test/test.doc",
-      "size": 9999999,
-      "crc32": "a39b7221",
-      "md5": "b36e0beb90db682003c5c41456daa0a5" ,
-      "sha1": "ff4d91031eccb22d3b04d9e90a124d790abe198a",
-	  "types": ["file", "office", "doc", ... ],
-	  "slug" : "M39TU0Mg==",
-	  "tags": ["color:red","owner:son"]
-    }
+ {
+  "requestId": xxxxxxxxx,
+  "success": true,
+  "result": {
+    "path": "/test/test.doc",
+    "size": 9999999,
+    "hash": "xxxxxxxxx",
+    "slug" : "M39TU0Mg==",
+    "tags": "tag1,tag2,tag3"
   }
+}
 ```
 
  **返回参数说明** 
