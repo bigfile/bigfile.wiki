@@ -8,8 +8,8 @@ PATCH /files
 |参数名|必选|类型|说明|
 |:----|:---|:-----|-----|
 |token |是  |string | Access Token    |
-|requestTime | 否 |int | 请求时间，当 secret创建时必选 |
-|sign | 否 |string | 签名，当 secret 创建时必选 |
+|requestTime | 否 | timestamp | 请求时间，当token设置了secret时为必填 |
+|sign | 否 |string | 签名，当token设置了secret时为必填 |
 |fileId |是  |string | 文件Id|
 |path |否  |string | 新文件路径，最大1000字符|
 |hidden |否  |boolean | 隐藏文件将不会被搜索到。当文件分片上传，未全部上传完成时，建议设置为隐藏状态。默认：否   |
