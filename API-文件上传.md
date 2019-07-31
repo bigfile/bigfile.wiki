@@ -26,7 +26,7 @@ POST /files
   "requestId": xxxxxxxxx,
   "success": true,
   "result": {
-    "fileId" : "M39TU0Mg==",
+    "fileId" : "xxxxxxxxxxxxx",
     "path": "/test/test.doc",
     "size": 9999999,
     "hash": "xxxxxxxxx",
