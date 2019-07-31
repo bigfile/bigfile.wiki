@@ -10,10 +10,13 @@ PATCH /files
 |token |是  |string | Access Token    |
 |requestTime | 否 | timestamp | 请求时间，当token设置了secret时为必填 |
 |sign | 否 |string | 签名，当token设置了secret时为必填 |
-|fileId |是  |string | 文件Id|
+|fileId |否  |string | 要修改的文件Id|
+|filePath |否  |string | 要修改的文件path|
 |path |否  |string | 新文件路径，最大1000字符|
 |hidden |否  |boolean | 隐藏文件将不会被搜索到。当文件分片上传，未全部上传完成时，建议设置为隐藏状态。默认：否   |
 |tags|否|string|多个tag使用英文逗号分隔，总共最大1000字符|
+
+- fileId、filePath 必须设置一个
 
 **返回示例**
 
