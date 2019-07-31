@@ -7,26 +7,29 @@ DELETE /files
 |参数名|必选|类型|说明|
 |:----    |:---|:----- |-----   |
 |token |是  |string | Access Token    |
+|requestTime | 否 | timestamp | 请求时间，当token设置了secret时为必填 |
+|sign | 否 |string | 签名，当token设置了secret时为必填 |
 |path |是  |string | 对象路径，最大1000字符|
-|force | 否 |bool | 如果对象是非空目录。1为强制删除。默认：0|
-| requestTime | 否 |int | 请求时间，当 secret创建时必选 |
-| sign | 否 |string | 签名，当 secret 创建时必选 |
- 
+|force | 否 |bool | 如果对象是非空目录，是否强制删除。默认：否|
+
 **返回示例**
 
 ``` 
-  {
-    "requestId": 1000000,
-    "success": true,
-    "result": {
-      "path": "/test/test.doc"
-    }
+ {
+  "requestId": xxxxxxxxx,
+  "success": true,
+  "result": {
+    "fileId" : "xxxxxxxxxxxxx",
+    "path": "/test/test.doc"
   }
+}
 ```
 
  **返回参数说明** 
 
 |参数名|类型|说明|
 |:-----  |:-----|-----|
-|requestId |string   |请求id  |
-|path |string   |上传路径  |
+|requestId|string|请求id|
+|fileId |string   |文件id |
+|path |string   |文件路径  |
+
