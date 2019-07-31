@@ -10,7 +10,7 @@ POST /files
 |requestTime | 否 | timestamp | 请求时间，当token设置了secret时为必填 |
 |sign | 否 |string | 签名，当token设置了secret时为必填 |
 |path |是  |string | 对象路径，最大1000字符|
-|file | 是|file | 上传文件，最大1MB。大文件请分片追加模式上传 |
+|file | 否 |file | 上传文件，最大1MB。大文件请分片追加模式上传。若不传则为创建目录 |
 |hash | 否 |string |上传内容hash值，sha512算法，128位字符。服务器用来校验上传是否完整|
 |size | 否 |int | 上传内容大小，单位是Byte，最大1048576（1MB）。服务器用来校验上传是否完整|
 |overwrite |否  |boolean | 若路径文件已存在，是否覆盖。默认：否   |
