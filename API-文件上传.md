@@ -7,7 +7,7 @@ POST /files
 |参数名|必选|类型|说明|
 |:----    |:---|:----- |-----   |
 |token |是  |string | Access Token    |
-|requestTime | 否 |int | 请求时间，当token设置了secret时为必填 |
+|requestTime | 否 | timestamp | 请求时间，当token设置了secret时为必填 |
 |sign | 否 |string | 签名，当token设置了secret时为必填 |
 |path |是  |string | 对象路径，最大1000字符|
 |file | 是|file | 上传文件，最大10MB。 |
