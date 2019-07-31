@@ -32,6 +32,7 @@ POST /files
     "path": "/test/test.doc",
     "size": 9999999,
     "hash": "xxxxxxxxx",
+    "isDir": false,
     "hidden": false,
     "tags": "tag1,tag2,tag3"
   }
@@ -47,5 +48,6 @@ POST /files
 |path |string   |文件路径  |
 |size |int   |上传内容大小  |
 |hash |sha512   |上传内容hash  |
+|isDir |bool   |是否为目录|
 |hidden |boolean | 文件是否隐藏  |
 |tags |string   |文件Tags|
