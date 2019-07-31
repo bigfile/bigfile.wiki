@@ -14,7 +14,7 @@ POST /files
 |operation |否  |int | 若路径文件已存在：0报错；1覆盖；2追加；3创建新名字。默认：0报错   |
 |hash | 否 |string | 文件的hash值，sha256算法，64个字符|
 |size | 否 |int | 文件的大小，最大10MB|
-|chunkIndex | 否 |int | 分片上传时，指定分片位置|
+|chunkIndex | 否 |int | 分片上传时，指定分片位置，从0开始|
 |isComplete | 否 |int | 是否已全部上传（ 0 表示未上传完，1表示上传完成） 默认为 1 |
 |tags|否|string|多个tag使用英文逗号分隔，总共最大1000字符|
  
