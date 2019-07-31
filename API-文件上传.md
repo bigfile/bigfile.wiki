@@ -15,8 +15,7 @@ POST /files
 |hash | 否 |string | 文件的hash值，sha256算法，64个字符|
 |size | 否 |int | 文件的大小，最大10MB|
 |isComplete | 否 |int | 是否已全部上传（ 0 表示未上传完，1表示上传完成） 默认为 1 |
-|tags|否|string|新文件属性(将覆盖上次的文件属性)，属性和值以英文:隔开，多个属性值使用英文逗号,分隔，属性名和属性值区分大小写,属性不能重复，属性不能为空,属性和值不能包含英文冒号和英文逗号，建议将英文逗号和冒号 转义成中文逗号和冒号,tags最大1000字符；例如：tags=color:red,owner:son|
-|extendsTags | 否 | string |  同tags，该属性会对它和它所在目录及祖目录，递归插入tags 属性，如果与tags属性重复则覆盖|
+|tags|否|string|多个tag使用英文逗号分隔，总共最大1000字符|
 |task|否|string|基于该文件，创建任务，json字符串，例如：`{"type": "index","action":"create","start_time":"2019-01-01", end_time:"2019-05-04"}`，必要参数：`type`, `callback_url`, 其他的遵循任务类型提交，详见创建任务|
  
 **返回示例**
