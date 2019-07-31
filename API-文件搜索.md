@@ -19,30 +19,30 @@ GET /files
 
 ``` 
 {
-	"requestId": "xxxxxxxxx",
-	"success": true,
-	"result": {
-		"total": 999,
-		"page": 1,
-		"size": 20,
-		"data": [
-			{
-				"fileId" => "xxxxxxxxxxxx",
-				"path": "/test/test/",
-				"size": 9999999,
-				"count": 0,
-				"createdAt": 1234567890,
-				"updatedAt": 1234567890
-			},
-			{
-				"fileId" => "xxxxxxxxxxxx",
-				"path": "/test/test.doc",
-				"hash": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx"				
-				"createdAt": 1234567890,
-				"updatedAt": 1234567890,
-			}
-		]
-	}
+  "requestId": "xxxxxxxxx",
+  "success": true,
+  "result": {
+    "total": 999,
+    "page": 1,
+    "size": 20,
+    "data": [
+      {
+        "fileId" => "xxxxxxxxxxxx",
+        "path": "/test/test/",
+        "size": 9999999,
+        "count": 0,
+        "createdAt": 1234567890,
+        "updatedAt": 1234567890
+      },
+      {
+        "fileId" => "xxxxxxxxxxxx",
+        "path": "/test/test.doc",
+        "hash": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "createdAt": 1234567890,
+        "updatedAt": 1234567890,
+      }
+    ]
+  }
 }
 ```
 
@@ -54,15 +54,12 @@ GET /files
 |total |int   |搜索结果总数  |
 |page |int   |搜索结果第几页 |
 |size |int   |搜索结果每页数量 |
-|data.path |string   |上传路径  |
+|data.fileId |string   |文件ID |
+|data.path |string   |文件路径  |
 |data.size |int   |文件或目录占用大小  |
 |data.dirCount |int   |子目录数量  |
 |data.fileCount |int   |子文件数量  |
-|data.crc32 |string   |上传文件的crc32  |
-|data.md5 |string   |上传文件的md5|
-|data.sha1 |string   |上传文件的sha1  |
-|data.types |string-array   |对象类型数组 |
-|data.slug |string   |文件标识 |
+|data.hash |sha512   |文件的hash  |
 |data.createdAt |timestamp  |创建时间 |
 |data.updatedAt |timestamp   |修改时间|
 
