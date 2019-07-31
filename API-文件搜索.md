@@ -7,20 +7,19 @@ GET /files
 |参数名|必选|类型|说明|
 |:----    |:---|:----- |-----   |
 |token |是  |string | Access Token    |
+|requestTime | 否 | timestamp | 请求时间，当token设置了secret时为必填 |
+|sign | 否 |string | 签名，当token设置了secret时为必填 |
 |path |是  |string | 要搜索的路径，最大1000字符|
-|types |否 |string-array   |对象类型数组 |
 |page |否 |int   |第几页。默认1 |
 |size |否 |int   |每页获取数量，默认20，最大100|
-|sort |否 |string-list   |排序方式。size 按大小顺序；-size 按大小倒叙；ctime  创建时间顺序；-ctime 创建时间倒叙；utime 更新时间顺序；-utime 更新时间倒叙|
-| requestTime | 否 |int | 请求时间，当 secret创建时必选 |
-| sign | 否 |string | 签名，当 secret 创建时必选 |
-| isComplete | 否 |int | 是否已全部上传（ 0 表示未上传完，1表示上传完成） 默认为 1 |
+|sort |否 |string|排序方式。name 文件名顺序；-name 文件名倒叙；size 按大小顺序；-size 按大小倒叙；ctime  创建时间顺序；-ctime 创建时间倒叙；utime 更新时间顺序；-utime 更新时间倒叙|
+|hidden | 否 |bool | 是否搜索隐藏文件，默认：否 |
 
 **返回示例**
 
 ``` 
-  {
-    "requestId": 1000000,
+{
+	"requestId": "xxxxxxxxx",
 	"success": true,
 	"result": {
 		"total": 999,
@@ -28,27 +27,23 @@ GET /files
 		"size": 20,
 		"data": [
 			{
-			  "path": "/test/test/",
-			  "size": 9999999,
-			  "count": 0,
-			  "types": ["directory"],
-			  "createdAt": 1234567890,
-			  "updatedAt": 1234567890		  
+				"fileId" => "xxxxxxxxxxxx",
+				"path": "/test/test/",
+				"size": 9999999,
+				"count": 0,
+				"createdAt": 1234567890,
+				"updatedAt": 1234567890
 			},
 			{
-			  "path": "/test/test.doc",
-			  "size": 9999999,
-			  "crc32": "a39b7221",
-			  "md5": "b36e0beb90db682003c5c41456daa0a5" ,
-			  "sha1": "ff4d91031eccb22d3b04d9e90a124d790abe198a"
-			  "types": ["file", "office", "doc", ... ], 
-			   "slug" => "M39TU0Mg==",
-			  "createdAt": 1234567890,
-			  "updatedAt": 1234567890,
-			},
-		]	
+				"fileId" => "xxxxxxxxxxxx",
+				"path": "/test/test.doc",
+				"hash": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx"				
+				"createdAt": 1234567890,
+				"updatedAt": 1234567890,
+			}
+		]
 	}
-  }
+}
 ```
 
  **返回参数说明** 
