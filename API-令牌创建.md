@@ -9,7 +9,7 @@ POST /tokens
 |requestTime|timestamp|是|请求时间戳，精确到秒。五分钟内有效。|
 |sign|string|是|请求签名|	
 |path|string|否|有效路径。默认为“／”|
-|ip|string|否|ip白名单。默认为空，不做限制|	
+|ip|string|否|ip白名单，逗号分隔，不设置为不限制IP|	
 |expiredAt|timestamp|否|指定过期时间戳，不设置为永久有效|
 |secret|string|否|32 位的字符串 为token设置密钥|
 |availableTimes|integer|否|为token设置可用次数，不设置为不限次数|
