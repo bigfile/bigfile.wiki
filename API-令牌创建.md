@@ -44,11 +44,9 @@ POST /tokens
 
 |字段|类型|说明|
 |:---|:---|---|
-|token|string|生成的Token值（十分钟内有效）|
+|token|string|生成的Token值|
 |path|string|该token的有效路径|
 |ip|string|该token IP白名单|
 |expiredAt|timestamp|该token过期时间|
 |readOnly|bool|是否仅用于下载文件|
 |availableTimes|integer|token可用次数|
-
-
