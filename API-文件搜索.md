@@ -57,8 +57,7 @@ GET /files
 |data.fileId |string   |文件ID |
 |data.path |string   |文件路径  |
 |data.size |int   |文件或目录占用大小  |
-|data.dirCount |int   |子目录数量  |
-|data.fileCount |int   |子文件数量  |
+|data.isDir |bool   |是否为目录，文件为：false  |
 |data.hash |sha512   |文件的hash  |
 |data.createdAt |timestamp  |创建时间 |
 |data.updatedAt |timestamp   |修改时间|
