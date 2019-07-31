@@ -16,7 +16,6 @@ POST /files
 |overwrite |否  |boolean | 若路径文件已存在，是否覆盖。默认：否   |
 |rename |否  |boolean | 若路径文件已存在，是否自动重命名。默认：否   |
 |append |否  |boolean | 若路径文件已存在，是否追加上传内容。默认：否   |
-
 |chunkIndex | 否 |int | 分片上传时，指定分片位置，从0开始|
 |chunkCount | 否 |int | 分片上传时，指定分片数量 |
 |tags|否|string|多个tag使用英文逗号分隔，总共最大1000字符|
