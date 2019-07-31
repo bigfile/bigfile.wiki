@@ -11,9 +11,12 @@ POST /files
 |sign | 否 |string | 签名，当token设置了secret时为必填 |
 |path |是  |string | 对象路径，最大1000字符|
 |file | 是|file | 上传文件，最大10MB。 |
-|operation |否  |int | 若路径文件已存在：0报错；1覆盖；2追加；3创建新名字。默认：0报错   |
 |hash | 否 |string | 文件的hash值，sha512算法，128位字符|
-|size | 否 |int | 文件的大小，最大10MB|
+|size | 否 |int | 文件的大小，单位是Byte，最大10MB|
+|overwrite |否  |boolean | 若路径文件已存在，是否覆盖。默认：否   |
+|rename |否  |boolean | 若路径文件已存在，是否自动重命名。默认：否   |
+|append |否  |boolean | 若路径文件已存在，是否追加上传内容。默认：否   |
+
 |chunkIndex | 否 |int | 分片上传时，指定分片位置，从0开始|
 |chunkCount | 否 |int | 分片上传时，指定分片数量 |
 |tags|否|string|多个tag使用英文逗号分隔，总共最大1000字符|
